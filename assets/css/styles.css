@@ -261,6 +261,16 @@ p + ul, p + ol { margin-top: -8px; }
     transform: rotate(90deg);
     padding: 4px 0;
   }
+  .ref-table th,
+  .ref-table td {
+    padding: 8px 6px;
+  }
+  .ref-table code,
+  p code,
+  li code,
+  .card-desc code {
+    overflow-wrap: anywhere;
+  }
 }
 
 /* -- Checklist -- */
